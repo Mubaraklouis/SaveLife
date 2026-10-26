@@ -10,6 +10,8 @@ from starlette.responses import JSONResponse
 from starlette.routing import Route
 
 from app.translator_utils import (
+import utils.transport
+import utils.session
     load_model,
     translate_prediction_to_response,
     translate_to_model_input,
